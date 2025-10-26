@@ -1,0 +1,18 @@
+- [x] Update Header.js: Change top-bar-icons to display 👤 Inloggen | Aanmelden
+- [x] Update Header.js: Restructure main-header into header-top (logo img, search bar, cart icon) and header-bottom (nav)
+- [x] Update Header.css: Add styles for .logo-img, .search-bar, .cart-icon, .header-top, .header-bottom
+- [x] Update Header.css: Adjust .main-header and .header-content for new structure
+- [x] Fix logo display: Change src in Header.js to "/logo.jpg"
+- [x] Fix cart visibility: Replace emoji with cart.png image and apply orange color filter in Header.css
+- [x] Fix category visibility: Update h3 and p colors in CategoryBlocks.css
+- [x] Test the changes by running the app
+- [x] Make CategoryBlocks height/width dynamic and mobile-responsive like OfferSection
+  - [x] Update .categories-grid to use CSS Grid with fixed 4 columns on desktop for centered positioning
+  - [x] Remove fixed width/min-height from .category-card, add flexible padding
+  - [x] Adjust .card-content padding for variable heights
+  - [x] Update mobile media queries to 2 column responsive grid
+  - [x] Add justify-content: center for desktop centering
+  - [x] Center the second row items in the grid
+  - [x] Test responsiveness across devices
+- [x] Rearrange sections: HeroBanner -> ProductSlider -> CategoryBlocks -> OfferSection -> Benefits -> FAQ
+- [x] Update section backgrounds for alternating white/light-gray theme
